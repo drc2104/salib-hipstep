@@ -847,6 +847,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   padding: 6px 13px;
   font-size: 12.5px;
   font-weight: 640;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: background 0.2s, color 0.2s, transform 0.2s;
 }
@@ -982,13 +984,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .kcl-win-pill {
   display: inline-flex;
   align-items: center;
+  gap: 3px;
   padding: 4px 12px;
   border-radius: var(--radius-pill);
   background: rgba(22, 128, 101, 0.14);
   color: var(--mint);
-  font-size: 15.5px;
+  font-size: clamp(13px, 3.2vw, 15.5px);
   font-weight: 800;
   letter-spacing: -0.02em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .kcl-bar-item .track {
